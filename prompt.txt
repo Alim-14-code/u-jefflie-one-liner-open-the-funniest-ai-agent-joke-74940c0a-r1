@@ -1,0 +1,1 @@
+Write one joke about AI agents in a single line of at most 280 characters, with a setup and a turn that pays off on how these systems talk, reason, apologize and confidently get things wrong.
